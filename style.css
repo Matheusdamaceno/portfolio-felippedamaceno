@@ -1,0 +1,123 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  display: flex;
+  background: #dddddd;
+}
+
+/* SIDEBAR */
+.sidebar {
+  width: 260px;
+  background: #588072;
+  color: white;
+  min-height: 100vh;
+  padding: 20px;
+  position: fixed;
+}
+
+.sidebar .perfil {
+  width: 70px;
+  border-radius: 50%;
+  margin-bottom: 10px;
+}
+
+.sidebar h2 {
+  font-size: 18px;
+  margin-bottom: 20px;
+  text-decoration: none;
+  color: white;
+}
+
+.sidebar nav a {
+  display: block;
+  color: white;
+  text-decoration: none;
+  margin: 10px 0;
+  font-size: 24px;
+}
+
+.sidebar nav a:hover {
+  text-decoration: underline;
+}
+
+/* CONTENT */
+.content {
+  margin-left: 260px;
+  width: calc(100% - 260px);
+}
+
+/* BANNER */
+.banner {
+  width: 100%;
+  height: auto;
+  max-height: 400px;
+  /* Ajuste a altura máxima conforme necessário */
+  object-fit: cover;
+  display: flex;
+  align-items: center;
+  padding: 40px;
+}
+
+.banner-text h1 {
+  font-size: 48px;
+  color: #1daac7;
+}
+
+.banner-text p {
+  color: white;
+  margin-top: 10px;
+}
+
+/* SEÇÕES */
+.sobre {
+  background: white;
+  padding: 20px;
+  margin: 20px;
+}
+
+.section-title {
+  background: #6bbad6;
+  color: black;
+  padding: 10px 20px;
+  margin: 20px;
+  width: fit-content;
+}
+
+/* CARDS */
+.cards {
+  display: flex;
+  gap: 20px;
+  padding: 20px;
+  flex-wrap: wrap;
+}
+
+.card {
+  background: white;
+  width: 260px;
+  padding: 10px;
+  text-align: center;
+}
+
+.card img {
+  width: 100%;
+}
+
+.card iframe {
+  width: 100%;
+  height: 150px;
+  border: none;
+}
+
+.card p {
+  margin-top: 10px;
+  font-size: 14px;
+}
+
+a {
+  text-decoration: none;
+}
